@@ -1,0 +1,1 @@
+f = open("arvud.txt", encoding="UTF-8") 
