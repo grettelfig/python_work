@@ -5,7 +5,7 @@ for rida in f:
     if loendur > 3:
         break
     else:
-        print(loendur, rida)
+        print(str(loendur )+ ". "  + rida)
         loendur += 1
 
 f.close()
