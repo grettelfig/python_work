@@ -1,22 +1,33 @@
 f = open("sisestatud_arvud.txt", "w", encoding="UTF-8")
 kord = 0
-arvud = f.readlines()
 
 while kord < 5:
     kasutaja_arv = input("Sisesta täisarv: ")
-    arv += 1
-    f.write(kasutaja_arv + "\n")
+    kord += 1
+    f.write(kasutaja_arv + "5\n")
 
-arvud = f.readlines()
+f.close()
 
-for arv in arvud:
+f = open("sisestatud_arvud.txt", "r", encoding="UTF-8")
+summa = 0
+
+for arv in f:
     summa += int(arv)
 
-keskmine = summa / len(summa)
+f.close()
 
-for arv in arvud:
+keskmine = summa / 5
+
+f = open("sisestatud_arvud.txt", "r", encoding="UTF-8")
+
+print("Sisestatud arvud:", end=" ")
+
+for arv in f:
     print(int(arv), end=" ")
 
-print("Summa: ", summa)
-print("Keskmine: ", keskmine)
+f.close()
+
+print()
+print("Summa:", summa)
+print("Keskmine:", keskmine)
 
